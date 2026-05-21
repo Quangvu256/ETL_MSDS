@@ -1,0 +1,33 @@
+# Local secrets / environment
+.env
+.env.*
+!.env.example
+
+# Python cache files in project root and all subdirectories
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.log
+
+# Local virtual environments
+.venv/
+.venv-build/
+venv/
+
+# Build artifacts
+build/
+dist/
+*.spec
+*.exe
+
+# Runtime uploads / generated outputs
+uploads/
+outputs/
+
+# Real input data / internal documents.
+# Commit only synthetic samples if needed.
+*.pdf
+*.xlsx
+!*[SYNTHETIC]*.pdf
+
