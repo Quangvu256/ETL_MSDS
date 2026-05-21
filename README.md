@@ -58,6 +58,51 @@ Neu can dong goi `.exe` sau nay:
 pip install pyinstaller
 ```
 
+## Dung Ban `.exe` Tu GitHub Release
+
+Day la cach khuyen nghi cho nguoi dung chi muon chay ung dung, khong can cai Python hoac build source code.
+
+1. Mo trang release:
+
+```text
+https://github.com/Quangvu256/ETL_MSDS/releases
+```
+
+2. Chon release moi nhat, tai file build `.zip` hoac artifact co chua `MSDS_ETL_App.exe`.
+3. Giai nen file vua tai ve vao mot thu muc rieng, vi du:
+
+```text
+C:\Tools\MSDS_ETL_App
+```
+
+4. Chay file:
+
+```text
+MSDS_ETL_App.exe
+```
+
+5. Sau khi app khoi dong, mo trinh duyet va truy cap:
+
+```text
+http://127.0.0.1:5000
+```
+
+Quy trinh su dung:
+
+1. Nhap Mistral API key tren giao dien web.
+2. Chon 1-10 file PDF MSDS.
+3. Tuy chon upload file PIF Excel rieng, neu khong app dung file PIF mac dinh di kem ban release.
+4. Bam phan tich.
+5. Tai file Excel ket qua o man hinh result.
+
+Luu y khi chay `.exe`:
+
+- Khong can cai Python neu dung ban `.exe` da build san.
+- Khong doi ten/xoa cac file va thu muc di kem trong ban release.
+- `uploads/` va `outputs/` se duoc tao hoac su dung trong thu muc chay app.
+- Neu Windows Defender/SmartScreen hien canh bao voi file tai tu internet, chon `More info` -> `Run anyway` neu ban tin tuong release cua repo nay.
+- Khong chia se Mistral API key, file MSDS/PIF noi bo, hoac file output neu chua kiem tra quyen du lieu.
+
 ## Chay Web App
 
 Tu thu muc project:
